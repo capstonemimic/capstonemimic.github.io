@@ -1,3 +1,3 @@
 ---
-to: https://openreview.net/pdf?id=54bwYZRlDE
+to: https://openreview.net/forum?id=54bwYZRlDE
 ---
